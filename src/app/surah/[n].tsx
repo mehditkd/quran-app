@@ -1,14 +1,16 @@
 import { Stack, useLocalSearchParams } from 'expo-router';
 import { FlatList, StyleSheet, Text, View } from 'react-native';
 import { getSurah, versesOfSurah } from '../../core/quran';
+import { useT } from '../../i18n';
 
 // Verse-by-verse reader. The mushaf page mode and audio are in the backlog.
 export default function SurahReader() {
+  const t = useT();
   const { n } = useLocalSearchParams<{ n: string }>();
   const surah = getSurah(Number(n));
   return (
     <>
-      <Stack.Screen options={{ title: `${surah.number}. ${surah.nameEn}` }} />
+      <Stack.Screen options={{ title: t('reader.title', { number: surah.number, name: surah.nameEn }) }} />
       <FlatList
         data={versesOfSurah(surah.number)}
         keyExtractor={(v) => String(v.id)}
@@ -17,7 +19,7 @@ export default function SurahReader() {
           <View style={styles.verse}>
             <Text style={styles.text}>{item.text}</Text>
             <Text style={styles.ref}>
-              {item.surah}:{item.ayah} · page {item.page} · juz {item.juz}
+              {t('reader.verseRef', { surah: item.surah, ayah: item.ayah, page: item.page, juz: item.juz })}
             </Text>
           </View>
         )}
