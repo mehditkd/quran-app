@@ -34,6 +34,7 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "import:quran": "node scripts/import-quran.mjs",
+    "import:divisions": "node scripts/import-divisions.mjs",
     "check": "npm run typecheck && npm test"
   },
   "private": true
