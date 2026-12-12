@@ -11,7 +11,7 @@ Si une tâche est trop grosse pour une session, la découper ici en sous-tâches
 | T00 | Données Hafs officielles, test d'intégrité, logique de base (srs, khatma, playlist), liste des sourates et lecteur verset par verset | — | DONE |
 | T01 | Système de traduction de l'interface (fr par défaut, ar, en) avec un fichier par langue ; tout le texte d'interface existant y passe | T00 | DOING (dev, 2026-12-12) |
 | T02 | Thème : clair / sépia / nuit, taille de police réglable, persistés ; écran Réglages | T01 | TODO |
-| T03 | Base locale expo-sqlite : schéma versionné avec migrations (positions, marque-pages, notes, cartes srs, historique de lecture, réglages) + tests de la couche d'accès | T00 | TODO |
+| T03 | Base locale expo-sqlite : schéma versionné avec migrations (positions, marque-pages, notes, cartes srs, historique de lecture, réglages) + tests de la couche d'accès | T00 | DOING (dev, 2026-12-12) |
 | T04 | Navigation à onglets : Lire · Écouter · Hifz · Progrès · Réglages | T01 | TODO |
 | T05 | Métadonnées hizb / quarts de hizb / sajdas depuis une source libre documentée dans `docs/DATA-SOURCES.md`, avec tests (60 hizb, 240 quarts) | T00 | TODO |
 
