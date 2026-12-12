@@ -21,7 +21,7 @@ Si une tâche est trop grosse pour une session, la découper ici en sous-tâches
 |---|---|---|---|
 | T10 | Écran « Aller à » : sourate, juz, hizb, page, verset (sourate:verset) | T04, T05 | TODO |
 | T11 | Sauvegarde et reprise **exacte** de la position (verset visible), y compris rotation, arrière-plan et redémarrage ; test de non-régression du bug « page qui saute » | T03 | TODO |
-| T12 | Rechercher des données de mise en page du mushaf de Médine (mot → ligne → page, 15 lignes) sous licence claire ; documenter ; importer avec tests. Ne jamais modifier le texte. Si rien de fiable : `BLOCKED` et proposer une alternative | T00 | TODO |
+| T12 | Rechercher des données de mise en page du mushaf de Médine (mot → ligne → page, 15 lignes) sous licence claire ; documenter ; importer avec tests. Ne jamais modifier le texte. Si rien de fiable : `BLOCKED` et proposer une alternative | T00 | DOING (dev, 2026-12-12) |
 | T13 | Mode mushaf : pages de 15 lignes, glissement droite→gauche, numéro de page, en-têtes de sourate et basmala | T12 | TODO |
 | T14 | Marque-pages multiples avec couleur + notes par verset ; liste des marque-pages | T03 | TODO |
 | T15 | Recherche arabe (sans voyelles) avec mise en évidence et accès direct au verset | T04 | TODO |
