@@ -2,6 +2,17 @@
 
 Entrées les plus récentes en haut.
 
+## 2026-12-12 02:55 — développeur — T50
+- Fait : icône (emblème géométrique original : étoile à huit branches + livre ouvert, vert et or, sans texte ni lettre arabe), icône adaptative Android (avec version monochrome), favicon, écran de démarrage clair/sombre via `expo-splash-screen`, maintenu jusqu'au chargement de la police coranique. Tout est régénérable : `node scripts/generate-app-icons.mjs` depuis `assets/brand/emblem.svg`. Tests sur les fichiers référencés par `app.json`. Corrigé au passage : l'app restait bloquée sur le chargement si la police échouait.
+- PR : https://github.com/mehditkd/quran-app/pull/5
+- Décisions : T50 était la seule tâche disponible (T01 et T03 en relecture bloquent le reste). Nom d'app laissé à « Quran App » en attendant le choix de Mehdi. Doc Expo en ligne inaccessible : options vérifiées dans les types du plugin installé (58.0.15).
+- Reste / problèmes : icône et écran de démarrage visibles seulement dans une build (T52), pas dans Expo Go. Conflit mineur possible avec la PR #1 (T01) dans `src/app/_layout.tsx` (imports).
+- Question pour Mehdi : quel nom pour l'app ? Propositions (disponibilité sur les stores non vérifiée) :
+  1. **Tartîl** — la récitation posée et soignée ; met l'accent sur l'écoute et la lecture.
+  2. **Wird** — la portion lue chaque jour ; colle à la khatma et aux séries.
+  3. **Hâfiz** — met en avant la mémorisation, l'axe fort face aux autres apps.
+  L'emblème (vert et or) te convient-il, ou préfères-tu une autre direction ?
+
 ## 2026-12-12 02:30 — développeur — T12
 - Fait : recherche de données de mise en page mot → ligne → page. Les données KFGQPC v18 du dépôt donnent page et lignes de début/fin par verset, mais pas la ligne de chaque mot. Seul jeu mot par mot trouvé : `zonetecde/mushaf-layout` (issu de l'API Quran.com), sans licence pour les données, et différent du KFGQPC sur 462 versets (QPC2). Détail : `docs/research/T12-mushaf-layout.md`.
 - PR : https://github.com/mehditkd/quran-app/pull/4 (documentation seulement)

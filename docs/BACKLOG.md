@@ -59,7 +59,7 @@ Si une tâche est trop grosse pour une session, la découper ici en sous-tâches
 
 | ID | Tâche | Dépend de | Statut |
 |---|---|---|---|
-| T50 | Icône, écran de démarrage, nom de l'app (proposer 3 noms à Mehdi dans le journal) | — | DOING (dev, 2026-12-12) |
+| T50 | Icône, écran de démarrage, nom de l'app (proposer 3 noms à Mehdi dans le journal) | — | REVIEW (PR #5) |
 | T51 | Accessibilité (lecteurs d'écran, tailles de texte système) et performance (liste de 6236 versets fluide) | T13, T20 | TODO |
 | T52 | Configuration EAS (profils preview/production), sans lancer de build payant sans accord de Mehdi | T50 | TODO |
 | T53 | Recette complète V1 : parcours de chaque fonction, liste des bugs dans le backlog | toutes | TODO |
