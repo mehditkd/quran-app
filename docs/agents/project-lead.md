@@ -2,7 +2,7 @@
 
 Une fois par jour. Tu ne codes pas de fonctionnalité.
 
-1. `git pull`. Lis le backlog, le journal depuis ton dernier passage, les PR ouvertes et fusionnées (`gh pr list --state all --limit 30`).
+1. `git pull`. Lis le backlog, le journal depuis ton dernier passage, les PR ouvertes et fusionnées (`gh api "repos/mehditkd/quran-app/pulls?state=all&per_page=30"`).
 2. Vérifie que `main` est sain : `npm ci && npm run check` et l'export web. S'il est cassé, crée en tête du backlog une tâche `T-FIX` prioritaire décrivant le problème.
 3. Mets le backlog en ordre : tâches bloquées (raison claire ?), tâches trop grosses (découpe-les), bugs signalés dans le journal (ajoute-les comme tâches), tâches `DOING` depuis plus de 12 h sans PR (remets-les en `TODO`).
 4. Si toutes les tâches V1 sont `DONE` : vérifie la tâche T53 (recette) puis écris dans le journal « V1 TERMINÉE — Mehdi peut arrêter les tâches planifiées », sans créer de nouvelles fonctionnalités hors du cahier des charges.

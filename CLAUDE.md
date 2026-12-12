@@ -21,6 +21,18 @@ Lis dans cet ordre avant de faire quoi que ce soit :
 8. Interface en **français**, via les fichiers de traduction (après T01). Code, noms et commentaires en anglais.
 9. En cas de doute sur une question religieuse ou de contenu : ne pas trancher, noter la question pour Mehdi dans le journal.
 
+## GitHub depuis une session cloud
+
+`gh pr …` (GraphQL) ne marche pas ici : utiliser l'API REST via `gh api`.
+- Pousser une branche : `git -c push.negotiate=true push -u origin <branche>`
+- Ouvrir une PR : `gh api repos/mehditkd/quran-app/pulls -f title='Txx: …' -f head='<branche>' -f base='main' -f body='…'` (brouillon : ajouter `-F draft=true`)
+- Lister les PR ouvertes : `gh api repos/mehditkd/quran-app/pulls?state=open`
+- Commenter : `gh api repos/mehditkd/quran-app/issues/<n>/comments -f body='…'`
+- Relire : `gh api repos/mehditkd/quran-app/pulls/<n>/reviews -f event='REQUEST_CHANGES' -f body='…'` (ou `COMMENT`)
+- Fusionner : `gh api -X PUT repos/mehditkd/quran-app/pulls/<n>/merge -f merge_method=squash`, puis supprimer la branche : `gh api -X DELETE repos/mehditkd/quran-app/git/refs/heads/<branche>`
+- Récupérer une PR : `git fetch origin <branche> && git checkout <branche>`
+Le dépôt est cloné en profondeur réduite : `git fetch --depth=50 origin main` si besoin d'historique.
+
 ## Architecture
 
 - `src/core/` : logique pure TypeScript, sans React Native, testée avec vitest dans `tests/`.
