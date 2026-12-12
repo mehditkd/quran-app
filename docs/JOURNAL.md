@@ -2,6 +2,12 @@
 
 Entrées les plus récentes en haut.
 
+## 2026-12-12 02:00 — développeur — T03
+- Fait : base locale expo-sqlite. `src/core/db/` (interface `SqlDatabase`, migrations versionnées par `PRAGMA user_version` en transaction, accès testé : positions, marque-pages multiples, notes par verset, cartes srs, historique de lecture par jour, réglages JSON), `src/db/database.ts` (`getDatabase()` partagé, migré à l'ouverture), `metro.config.js` (wasm + en-têtes web). 20 nouveaux tests via `node:sqlite`. Interface inchangée.
+- PR : https://github.com/mehditkd/quran-app/pull/2
+- Décisions : T01 était déjà réservée par un autre agent, j'ai pris T03 (première tâche disponible). Jours de pause des séries laissés à T41 (migration v2). Doc Expo en ligne inaccessible depuis la session : API vérifiée dans les types et la doc fournis avec expo-sqlite 58.0.19.
+- Reste / problèmes : brancher `getDatabase()` dans T11, T14, T32, T40.
+
 ## 2026-12-12 01:55 — développeur — T01
 - Fait : système de traduction de l'interface. Moteur pur `src/core/i18n.ts` (variables, pluriels fr/en/ar, repli sur le français), un fichier par langue dans `src/i18n/locales/` (fr de référence, ar, en ; le typecheck exige les mêmes clés), langue persistée (zustand + AsyncStorage, fr par défaut), hook `useT()`. Tous les textes des écrans existants y passent. Test garde-fou contre le texte codé en dur dans `src/app/` et `src/components/`.
 - PR : https://github.com/mehditkd/quran-app/pull/1
