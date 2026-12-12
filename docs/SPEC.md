@@ -23,6 +23,17 @@ Inspiration : Golden Quran (très complète) — on reprend l'essentiel de la le
 5. **Bienveillance.** Séries avec pause possible, aucun message culpabilisant, pas de classement public.
 6. **Vie privée.** Pas de compte obligatoire, pas de traceurs publicitaires ; données de l'utilisateur stockées sur le téléphone.
 
+## Référence religieuse : manhaj salafi (demande explicite de Mehdi)
+
+Mehdi suit le manhaj salafi. C'est un critère de choix pour **tout le contenu** de l'app :
+- **Tafsir** : privilégier As-Sa'di, Ibn Kathir et le Tafsir al-Muyassar (publié par le Complexe du Roi Fahd). Aucun tafsir d'une autre orientation sans accord de Mehdi.
+- **Traduction française** : en priorité celle publiée ou révisée par le Complexe du Roi Fahd ; toute autre traduction doit être validée par Mehdi.
+- **Récitateurs** : récitations murattal classiques, sans aucune musique ni effet sonore ; ajouts prioritaires : imams du Haram (ex. Abdurrahman As-Sudais, Saud Ash-Shuraim, Maher Al-Muaiqly) après vérification des URL.
+- **Invocations et rappels** (s'il y en a plus tard) : uniquement des textes authentiques avec leur référence (Coran ou hadith authentifié), sans invocation inventée.
+- **Interface** : aucune musique, aucun son décoratif, aucune image d'être vivant ; décoration géométrique ou calligraphique seulement.
+- **Pratiques collectives ou rituelles** (khatma de groupe, invocation de fin de khatma, compteur de tasbih, etc.) : ne rien ajouter qui suppose un avis religieux sans validation de Mehdi.
+- En cas de doute : ne pas trancher, poser la question à Mehdi dans le journal.
+
 ## Périmètre V1
 
 ### 1. Lecture

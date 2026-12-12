@@ -2,6 +2,9 @@
 
 Entrées les plus récentes en haut.
 
+## 2026-12-12 06:35 — Mehdi (via Claude) — consigne
+- Mehdi suit le manhaj salafi : c'est un critère obligatoire pour tout le contenu (tafsir, traduction, récitateurs, invocations, interface). Voir la nouvelle section « Référence religieuse » de `docs/SPEC.md`. Relecteur : vérifier ce point sur chaque PR qui ajoute du contenu.
+
 ## 2026-12-12 02:55 — développeur — T50
 - Fait : icône (emblème géométrique original : étoile à huit branches + livre ouvert, vert et or, sans texte ni lettre arabe), icône adaptative Android (avec version monochrome), favicon, écran de démarrage clair/sombre via `expo-splash-screen`, maintenu jusqu'au chargement de la police coranique. Tout est régénérable : `node scripts/generate-app-icons.mjs` depuis `assets/brand/emblem.svg`. Tests sur les fichiers référencés par `app.json`. Corrigé au passage : l'app restait bloquée sur le chargement si la police échouait.
 - PR : https://github.com/mehditkd/quran-app/pull/5
