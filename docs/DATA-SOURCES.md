@@ -14,4 +14,5 @@ Toute donnée ajoutée à l'app (texte, traduction, tafsir, audio, mise en page,
 - everyayah.com, fichiers par verset (`https://everyayah.com/data/<dossier>/SSSAAA.mp3`). Conditions d'usage à vérifier avant publication.
 
 ## À trouver
-- Mise en page mushaf 15 lignes (T12), hizb/quarts (T05), traduction française (T16), tafsir (V1 si licence claire).
+- Mise en page mushaf 15 lignes (T12) : aucune source à licence claire au niveau du mot, voir `docs/research/T12-mushaf-layout.md`.
+- hizb/quarts (T05), traduction française (T16), tafsir (V1 si licence claire).
