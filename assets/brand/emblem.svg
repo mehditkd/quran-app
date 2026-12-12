@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+    <defs><radialGradient id="bg" cx="50%" cy="40%" r="75%">
+         <stop offset="0%" stop-color="#14532D"/><stop offset="100%" stop-color="#0B2E1A"/>
+       </radialGradient></defs><rect width="1024" height="1024" fill="url(#bg)"/><g transform="translate(512 512) scale(0.92) translate(-512 -512)">
+    <g stroke="#D4A537" stroke-width="28" stroke-linejoin="round" fill="#14532D">
+      <path d="M242 242 H782 V782 H242 Z"/>
+      <path d="M242 242 H782 V782 H242 Z" transform="rotate(45 512 512)"/>
+      <path d="M242 242 H782 V782 H242 Z" stroke="none"/>
+    </g>
+    <g fill="#F7F1E3">
+      <path d="M500 448 C440 408 372 400 318 414 L318 626 C372 612 440 620 500 660 Z"/>
+      <path d="M524 448 C584 408 652 400 706 414 L706 626 C652 612 584 620 524 660 Z"/>
+    </g>
+    <g stroke="#D4A537" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.55">
+        <path d="M360 470 C405 462 445 470 470 486"/><path d="M360 520 C405 512 445 520 470 536"/>
+        <path d="M360 570 C405 562 445 570 470 586"/><path d="M664 470 C619 462 579 470 554 486"/>
+        <path d="M664 520 C619 512 579 520 554 536"/><path d="M664 570 C619 562 579 570 554 586"/>
+      </g></g></svg>
