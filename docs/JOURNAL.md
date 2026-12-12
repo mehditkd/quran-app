@@ -2,6 +2,16 @@
 
 Entrées les plus récentes en haut.
 
+## 2026-12-12 02:05 — développeur — T05
+- Fait : métadonnées hizb / quarts / sajdas. Positions Tanzil (via `elsagradocoran/qurandata`, CC BY 4.0, extrait numérique seulement) alignées sur les signes ۞ et ۩ du texte officiel KFGQPC ; `src/core/divisions.ts` + tests (60 hizb, 240 quarts, 15 sajdas). Source documentée dans `docs/DATA-SOURCES.md`.
+- PR : https://github.com/mehditkd/quran-app/pull/3
+- Décision : le lancement manuel demandait T03, mais T03 était déjà réservée (`DOING`) par un autre agent quelques minutes plus tôt ; pour éviter un double travail, j'ai pris la tâche libre suivante (T05), comme le prévoit `docs/agents/developer.md`.
+- Reste / problèmes : 1 correction appliquée (quart 106 : 15:50 → 15:49, signe officiel). Attribution CC BY à afficher dans un écran « crédits » (à prévoir, T50/T53).
+- Questions pour Mehdi :
+  1. La page de licence de Tanzil (tanzil.net/docs/quran_metadata) n'a pas pu être lue depuis le cloud : peux-tu confirmer que ses métadonnées sont libres (CC BY) ?
+  2. Dans les données officielles, le champ `jozz` fait commencer le juz 4 à 3:92 et le juz 11 à 9:94, alors que le signe ۞ imprimé est à 3:93 et 9:93. Les quarts suivent le signe imprimé. Quelle référence veux-tu pour « Aller au juz » (T10) ?
+  3. Type de sajda (obligatoire / recommandée selon les écoles) : non importé. Faut-il l'afficher, et selon quelle école ?
+
 ## 2026-12-12 02:00 — développeur — T03
 - Fait : base locale expo-sqlite. `src/core/db/` (interface `SqlDatabase`, migrations versionnées par `PRAGMA user_version` en transaction, accès testé : positions, marque-pages multiples, notes par verset, cartes srs, historique de lecture par jour, réglages JSON), `src/db/database.ts` (`getDatabase()` partagé, migré à l'ouverture), `metro.config.js` (wasm + en-têtes web). 20 nouveaux tests via `node:sqlite`. Interface inchangée.
 - PR : https://github.com/mehditkd/quran-app/pull/2
