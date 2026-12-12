@@ -2,6 +2,13 @@
 
 Entrées les plus récentes en haut.
 
+## 2026-12-12 02:30 — développeur — T12
+- Fait : recherche de données de mise en page mot → ligne → page. Les données KFGQPC v18 du dépôt donnent page et lignes de début/fin par verset, mais pas la ligne de chaque mot. Seul jeu mot par mot trouvé : `zonetecde/mushaf-layout` (issu de l'API Quran.com), sans licence pour les données, et différent du KFGQPC sur 462 versets (QPC2). Détail : `docs/research/T12-mushaf-layout.md`.
+- PR : https://github.com/mehditkd/quran-app/pull/4 (documentation seulement)
+- Statut : T12 → BLOCKED, donc T13 aussi.
+- Décisions : le lancement manuel demandait T01, mais T01 était déjà livrée par un autre agent (PR #1, en relecture). T02/T04 attendent T01, T05 était réservée, T11/T14/T33 attendent la fusion de T03 (PR #2) : T12 était la seule tâche disponible.
+- Question pour Mehdi : pour le mode mushaf (T13), accepter en V1 un mode « fidèle à la page » construit sur les données officielles (mêmes pages et versets que le papier, coupure des lignes dans un verset approximative) ? Ou chercher une autorisation écrite (KFGQPC, ou Quran Foundation/QUL) pour une mise en page exacte au mot ? Si oui pour la première option, le chef de projet peut remplacer la dépendance T13 → T12 en conséquence.
+
 ## 2026-12-12 02:05 — développeur — T05
 - Fait : métadonnées hizb / quarts / sajdas. Positions Tanzil (via `elsagradocoran/qurandata`, CC BY 4.0, extrait numérique seulement) alignées sur les signes ۞ et ۩ du texte officiel KFGQPC ; `src/core/divisions.ts` + tests (60 hizb, 240 quarts, 15 sajdas). Source documentée dans `docs/DATA-SOURCES.md`.
 - PR : https://github.com/mehditkd/quran-app/pull/3
